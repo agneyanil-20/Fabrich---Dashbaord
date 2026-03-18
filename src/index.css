@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-[#F2F2F2] text-[#2C2924] antialiased;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/40 shadow-[0_8px_32px_0_rgba(0,0,0,0.05)];
+}
+
+.soft-card {
+  @apply bg-white rounded-[2rem] border border-[#E8E2D9]/50 shadow-[0_10px_40px_-15px_rgba(0,0,0,0.05)];
+}
+
+.pill {
+  @apply px-3 py-1.5 rounded-full text-[11px] font-semibold tracking-wide flex items-center gap-2;
+}
+
+.sidebar-icon {
+  @apply w-10 h-10 flex items-center justify-center rounded-xl transition-all duration-300;
+}
+
+.sidebar-icon.active {
+  @apply bg-[#2C2924] text-white shadow-lg;
+}
+
+.sidebar-icon:not(.active) {
+  @apply text-[#A39684] hover:bg-[#F5F2ED] hover:text-[#2C2924];
+}
